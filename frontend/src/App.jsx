@@ -1,120 +1,89 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+import { useState, useRef } from 'react'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [input, setInput] = useState('')
+  const [output, setOutput] = useState('')
+  const [htmlTokens, setHtmlTokens] = useState(null)
+  const [pulseTokens, setPulseTokens] = useState(null)
+  const [isError, setIsError] = useState(false)
+  const debounceRef = useRef(null)
+
+  function handleChange(e) {
+    const html = e.target.value
+    setInput(html)
+    clearTimeout(debounceRef.current)
+    debounceRef.current = setTimeout(() => encodeHtml(html), 180)
+  }
+
+  async function encodeHtml(html) {
+    if (!html.trim()) {
+      setOutput('')
+      setHtmlTokens(null)
+      setPulseTokens(null)
+      setIsError(false)
+      return
+    }
+    try {
+      const res = await fetch('/encode', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ html }),
+      })
+      const data = await res.json()
+      setOutput(data.pulse)
+      setHtmlTokens(data.html_tokens)
+      setPulseTokens(data.pulse_tokens)
+      setIsError(false)
+    } catch (err) {
+      setOutput(err.message)
+      setHtmlTokens(null)
+      setPulseTokens(null)
+      setIsError(true)
+    }
+  }
+
+  const savings = htmlTokens && pulseTokens
+    ? Math.round((1 - pulseTokens / htmlTokens) * 100)
+    : null
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <div className="encoder">
+      <header className="encoder-header">
+        <h1>PulseCode <span className="badge">Encoder</span></h1>
+        {savings !== null && (
+          <span className="savings">{savings}% fewer tokens</span>
+        )}
+      </header>
+      <div className="panes">
+        <div className="pane">
+          <div className="pane-label">
+            HTML Input
+            {htmlTokens !== null && (
+              <span className="token-count">{htmlTokens} tokens</span>
+            )}
+          </div>
+          <textarea
+            className="pane-input"
+            value={input}
+            onChange={handleChange}
+            placeholder={'<button className="flex p-4 bg-blue-600 text-white">Submit</button>'}
+            spellCheck={false}
+          />
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+        <div className="pane">
+          <div className="pane-label">
+            Pulse Output
+            {pulseTokens !== null && (
+              <span className="token-count">{pulseTokens} tokens</span>
+            )}
+          </div>
+          <p className={`pane-output${isError ? ' error' : ''}${!output ? ' empty' : ''}`}>
+            {output || 'Encoded pulse will appear here…'}
           </p>
         </div>
-        <button
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+      </div>
+    </div>
   )
 }
 

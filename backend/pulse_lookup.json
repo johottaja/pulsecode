@@ -1,0 +1,1174 @@
+{
+  "tags": [
+    {
+      "tag": "div",
+      "token": 20000
+    },
+    {
+      "tag": "span",
+      "token": 20001
+    },
+    {
+      "tag": "p",
+      "token": 20002
+    },
+    {
+      "tag": "h1",
+      "token": 20003
+    },
+    {
+      "tag": "h2",
+      "token": 20004
+    },
+    {
+      "tag": "h3",
+      "token": 20005
+    },
+    {
+      "tag": "h4",
+      "token": 20006
+    },
+    {
+      "tag": "h5",
+      "token": 20007
+    },
+    {
+      "tag": "h6",
+      "token": 20008
+    },
+    {
+      "tag": "img",
+      "token": 20009
+    },
+    {
+      "tag": "a",
+      "token": 20010
+    },
+    {
+      "tag": "button",
+      "token": 20011
+    },
+    {
+      "tag": "input",
+      "token": 20012
+    },
+    {
+      "tag": "textarea",
+      "token": 20013
+    },
+    {
+      "tag": "select",
+      "token": 20014
+    },
+    {
+      "tag": "option",
+      "token": 20015
+    },
+    {
+      "tag": "form",
+      "token": 20016
+    }
+  ],
+  "classes": [
+    {
+      "class": "flex",
+      "token": 20017
+    },
+    {
+      "class": "grid",
+      "token": 20018
+    },
+    {
+      "class": "flex-col",
+      "token": 20019
+    },
+    {
+      "class": "justify-center",
+      "token": 20020
+    },
+    {
+      "class": "items-center",
+      "token": 20021
+    },
+    {
+      "class": "bg-red-100",
+      "token": 20022
+    },
+    {
+      "class": "bg-red-200",
+      "token": 20023
+    },
+    {
+      "class": "bg-red-300",
+      "token": 20024
+    },
+    {
+      "class": "bg-red-400",
+      "token": 20025
+    },
+    {
+      "class": "bg-red-500",
+      "token": 20026
+    },
+    {
+      "class": "bg-red-600",
+      "token": 20027
+    },
+    {
+      "class": "bg-red-700",
+      "token": 20028
+    },
+    {
+      "class": "bg-red-800",
+      "token": 20029
+    },
+    {
+      "class": "bg-red-900",
+      "token": 20030
+    },
+    {
+      "class": "bg-green-100",
+      "token": 20031
+    },
+    {
+      "class": "bg-green-200",
+      "token": 20032
+    },
+    {
+      "class": "bg-green-300",
+      "token": 20033
+    },
+    {
+      "class": "bg-green-400",
+      "token": 20034
+    },
+    {
+      "class": "bg-green-500",
+      "token": 20035
+    },
+    {
+      "class": "bg-green-600",
+      "token": 20036
+    },
+    {
+      "class": "bg-green-700",
+      "token": 20037
+    },
+    {
+      "class": "bg-green-800",
+      "token": 20038
+    },
+    {
+      "class": "bg-green-900",
+      "token": 20039
+    },
+    {
+      "class": "bg-blue-100",
+      "token": 20040
+    },
+    {
+      "class": "bg-blue-200",
+      "token": 20041
+    },
+    {
+      "class": "bg-blue-300",
+      "token": 20042
+    },
+    {
+      "class": "bg-blue-400",
+      "token": 20043
+    },
+    {
+      "class": "bg-blue-500",
+      "token": 20044
+    },
+    {
+      "class": "bg-blue-600",
+      "token": 20045
+    },
+    {
+      "class": "bg-blue-700",
+      "token": 20046
+    },
+    {
+      "class": "bg-blue-800",
+      "token": 20047
+    },
+    {
+      "class": "bg-blue-900",
+      "token": 20048
+    },
+    {
+      "class": "bg-yellow-100",
+      "token": 20049
+    },
+    {
+      "class": "bg-yellow-200",
+      "token": 20050
+    },
+    {
+      "class": "bg-yellow-300",
+      "token": 20051
+    },
+    {
+      "class": "bg-yellow-400",
+      "token": 20052
+    },
+    {
+      "class": "bg-yellow-500",
+      "token": 20053
+    },
+    {
+      "class": "bg-yellow-600",
+      "token": 20054
+    },
+    {
+      "class": "bg-yellow-700",
+      "token": 20055
+    },
+    {
+      "class": "bg-yellow-800",
+      "token": 20056
+    },
+    {
+      "class": "bg-yellow-900",
+      "token": 20057
+    },
+    {
+      "class": "bg-purple-100",
+      "token": 20058
+    },
+    {
+      "class": "bg-purple-200",
+      "token": 20059
+    },
+    {
+      "class": "bg-purple-300",
+      "token": 20060
+    },
+    {
+      "class": "bg-purple-400",
+      "token": 20061
+    },
+    {
+      "class": "bg-purple-500",
+      "token": 20062
+    },
+    {
+      "class": "bg-purple-600",
+      "token": 20063
+    },
+    {
+      "class": "bg-purple-700",
+      "token": 20064
+    },
+    {
+      "class": "bg-purple-800",
+      "token": 20065
+    },
+    {
+      "class": "bg-purple-900",
+      "token": 20066
+    },
+    {
+      "class": "bg-orange-100",
+      "token": 20067
+    },
+    {
+      "class": "bg-orange-200",
+      "token": 20068
+    },
+    {
+      "class": "bg-orange-300",
+      "token": 20069
+    },
+    {
+      "class": "bg-orange-400",
+      "token": 20070
+    },
+    {
+      "class": "bg-orange-500",
+      "token": 20071
+    },
+    {
+      "class": "bg-orange-600",
+      "token": 20072
+    },
+    {
+      "class": "bg-orange-700",
+      "token": 20073
+    },
+    {
+      "class": "bg-orange-800",
+      "token": 20074
+    },
+    {
+      "class": "bg-orange-900",
+      "token": 20075
+    },
+    {
+      "class": "bg-pink-100",
+      "token": 20076
+    },
+    {
+      "class": "bg-pink-200",
+      "token": 20077
+    },
+    {
+      "class": "bg-pink-300",
+      "token": 20078
+    },
+    {
+      "class": "bg-pink-400",
+      "token": 20079
+    },
+    {
+      "class": "bg-pink-500",
+      "token": 20080
+    },
+    {
+      "class": "bg-pink-600",
+      "token": 20081
+    },
+    {
+      "class": "bg-pink-700",
+      "token": 20082
+    },
+    {
+      "class": "bg-pink-800",
+      "token": 20083
+    },
+    {
+      "class": "bg-pink-900",
+      "token": 20084
+    },
+    {
+      "class": "bg-brown-100",
+      "token": 20085
+    },
+    {
+      "class": "bg-brown-200",
+      "token": 20086
+    },
+    {
+      "class": "bg-brown-300",
+      "token": 20087
+    },
+    {
+      "class": "bg-brown-400",
+      "token": 20088
+    },
+    {
+      "class": "bg-brown-500",
+      "token": 20089
+    },
+    {
+      "class": "bg-brown-600",
+      "token": 20090
+    },
+    {
+      "class": "bg-brown-700",
+      "token": 20091
+    },
+    {
+      "class": "bg-brown-800",
+      "token": 20092
+    },
+    {
+      "class": "bg-brown-900",
+      "token": 20093
+    },
+    {
+      "class": "bg-gray-100",
+      "token": 20094
+    },
+    {
+      "class": "bg-gray-200",
+      "token": 20095
+    },
+    {
+      "class": "bg-gray-300",
+      "token": 20096
+    },
+    {
+      "class": "bg-gray-400",
+      "token": 20097
+    },
+    {
+      "class": "bg-gray-500",
+      "token": 20098
+    },
+    {
+      "class": "bg-gray-600",
+      "token": 20099
+    },
+    {
+      "class": "bg-gray-700",
+      "token": 20100
+    },
+    {
+      "class": "bg-gray-800",
+      "token": 20101
+    },
+    {
+      "class": "bg-gray-900",
+      "token": 20102
+    },
+    {
+      "class": "bg-neutral-100",
+      "token": 20103
+    },
+    {
+      "class": "bg-neutral-200",
+      "token": 20104
+    },
+    {
+      "class": "bg-neutral-300",
+      "token": 20105
+    },
+    {
+      "class": "bg-neutral-400",
+      "token": 20106
+    },
+    {
+      "class": "bg-neutral-500",
+      "token": 20107
+    },
+    {
+      "class": "bg-neutral-600",
+      "token": 20108
+    },
+    {
+      "class": "bg-neutral-700",
+      "token": 20109
+    },
+    {
+      "class": "bg-neutral-800",
+      "token": 20110
+    },
+    {
+      "class": "bg-neutral-900",
+      "token": 20111
+    },
+    {
+      "class": "text-red-100",
+      "token": 20112
+    },
+    {
+      "class": "text-red-200",
+      "token": 20113
+    },
+    {
+      "class": "text-red-300",
+      "token": 20114
+    },
+    {
+      "class": "text-red-400",
+      "token": 20115
+    },
+    {
+      "class": "text-red-500",
+      "token": 20116
+    },
+    {
+      "class": "text-red-600",
+      "token": 20117
+    },
+    {
+      "class": "text-red-700",
+      "token": 20118
+    },
+    {
+      "class": "text-red-800",
+      "token": 20119
+    },
+    {
+      "class": "text-red-900",
+      "token": 20120
+    },
+    {
+      "class": "text-green-100",
+      "token": 20121
+    },
+    {
+      "class": "text-green-200",
+      "token": 20122
+    },
+    {
+      "class": "text-green-300",
+      "token": 20123
+    },
+    {
+      "class": "text-green-400",
+      "token": 20124
+    },
+    {
+      "class": "text-green-500",
+      "token": 20125
+    },
+    {
+      "class": "text-green-600",
+      "token": 20126
+    },
+    {
+      "class": "text-green-700",
+      "token": 20127
+    },
+    {
+      "class": "text-green-800",
+      "token": 20128
+    },
+    {
+      "class": "text-green-900",
+      "token": 20129
+    },
+    {
+      "class": "text-blue-100",
+      "token": 20130
+    },
+    {
+      "class": "text-blue-200",
+      "token": 20131
+    },
+    {
+      "class": "text-blue-300",
+      "token": 20132
+    },
+    {
+      "class": "text-blue-400",
+      "token": 20133
+    },
+    {
+      "class": "text-blue-500",
+      "token": 20134
+    },
+    {
+      "class": "text-blue-600",
+      "token": 20135
+    },
+    {
+      "class": "text-blue-700",
+      "token": 20136
+    },
+    {
+      "class": "text-blue-800",
+      "token": 20137
+    },
+    {
+      "class": "text-blue-900",
+      "token": 20138
+    },
+    {
+      "class": "text-yellow-100",
+      "token": 20139
+    },
+    {
+      "class": "text-yellow-200",
+      "token": 20140
+    },
+    {
+      "class": "text-yellow-300",
+      "token": 20141
+    },
+    {
+      "class": "text-yellow-400",
+      "token": 20142
+    },
+    {
+      "class": "text-yellow-500",
+      "token": 20143
+    },
+    {
+      "class": "text-yellow-600",
+      "token": 20144
+    },
+    {
+      "class": "text-yellow-700",
+      "token": 20145
+    },
+    {
+      "class": "text-yellow-800",
+      "token": 20146
+    },
+    {
+      "class": "text-yellow-900",
+      "token": 20147
+    },
+    {
+      "class": "text-purple-100",
+      "token": 20148
+    },
+    {
+      "class": "text-purple-200",
+      "token": 20149
+    },
+    {
+      "class": "text-purple-300",
+      "token": 20150
+    },
+    {
+      "class": "text-purple-400",
+      "token": 20151
+    },
+    {
+      "class": "text-purple-500",
+      "token": 20152
+    },
+    {
+      "class": "text-purple-600",
+      "token": 20153
+    },
+    {
+      "class": "text-purple-700",
+      "token": 20154
+    },
+    {
+      "class": "text-purple-800",
+      "token": 20155
+    },
+    {
+      "class": "text-purple-900",
+      "token": 20156
+    },
+    {
+      "class": "text-orange-100",
+      "token": 20157
+    },
+    {
+      "class": "text-orange-200",
+      "token": 20158
+    },
+    {
+      "class": "text-orange-300",
+      "token": 20159
+    },
+    {
+      "class": "text-orange-400",
+      "token": 20160
+    },
+    {
+      "class": "text-orange-500",
+      "token": 20161
+    },
+    {
+      "class": "text-orange-600",
+      "token": 20162
+    },
+    {
+      "class": "text-orange-700",
+      "token": 20163
+    },
+    {
+      "class": "text-orange-800",
+      "token": 20164
+    },
+    {
+      "class": "text-orange-900",
+      "token": 20165
+    },
+    {
+      "class": "text-pink-100",
+      "token": 20166
+    },
+    {
+      "class": "text-pink-200",
+      "token": 20167
+    },
+    {
+      "class": "text-pink-300",
+      "token": 20168
+    },
+    {
+      "class": "text-pink-400",
+      "token": 20169
+    },
+    {
+      "class": "text-pink-500",
+      "token": 20170
+    },
+    {
+      "class": "text-pink-600",
+      "token": 20171
+    },
+    {
+      "class": "text-pink-700",
+      "token": 20172
+    },
+    {
+      "class": "text-pink-800",
+      "token": 20173
+    },
+    {
+      "class": "text-pink-900",
+      "token": 20174
+    },
+    {
+      "class": "text-brown-100",
+      "token": 20175
+    },
+    {
+      "class": "text-brown-200",
+      "token": 20176
+    },
+    {
+      "class": "text-brown-300",
+      "token": 20177
+    },
+    {
+      "class": "text-brown-400",
+      "token": 20178
+    },
+    {
+      "class": "text-brown-500",
+      "token": 20179
+    },
+    {
+      "class": "text-brown-600",
+      "token": 20180
+    },
+    {
+      "class": "text-brown-700",
+      "token": 20181
+    },
+    {
+      "class": "text-brown-800",
+      "token": 20182
+    },
+    {
+      "class": "text-brown-900",
+      "token": 20183
+    },
+    {
+      "class": "text-gray-100",
+      "token": 20184
+    },
+    {
+      "class": "text-gray-200",
+      "token": 20185
+    },
+    {
+      "class": "text-gray-300",
+      "token": 20186
+    },
+    {
+      "class": "text-gray-400",
+      "token": 20187
+    },
+    {
+      "class": "text-gray-500",
+      "token": 20188
+    },
+    {
+      "class": "text-gray-600",
+      "token": 20189
+    },
+    {
+      "class": "text-gray-700",
+      "token": 20190
+    },
+    {
+      "class": "text-gray-800",
+      "token": 20191
+    },
+    {
+      "class": "text-gray-900",
+      "token": 20192
+    },
+    {
+      "class": "text-neutral-100",
+      "token": 20193
+    },
+    {
+      "class": "text-neutral-200",
+      "token": 20194
+    },
+    {
+      "class": "text-neutral-300",
+      "token": 20195
+    },
+    {
+      "class": "text-neutral-400",
+      "token": 20196
+    },
+    {
+      "class": "text-neutral-500",
+      "token": 20197
+    },
+    {
+      "class": "text-neutral-600",
+      "token": 20198
+    },
+    {
+      "class": "text-neutral-700",
+      "token": 20199
+    },
+    {
+      "class": "text-neutral-800",
+      "token": 20200
+    },
+    {
+      "class": "text-neutral-900",
+      "token": 20201
+    },
+    {
+      "class": "border-red-100",
+      "token": 20202
+    },
+    {
+      "class": "border-red-200",
+      "token": 20203
+    },
+    {
+      "class": "border-red-300",
+      "token": 20204
+    },
+    {
+      "class": "border-red-400",
+      "token": 20205
+    },
+    {
+      "class": "border-red-500",
+      "token": 20206
+    },
+    {
+      "class": "border-red-600",
+      "token": 20207
+    },
+    {
+      "class": "border-red-700",
+      "token": 20208
+    },
+    {
+      "class": "border-red-800",
+      "token": 20209
+    },
+    {
+      "class": "border-red-900",
+      "token": 20210
+    },
+    {
+      "class": "border-green-100",
+      "token": 20211
+    },
+    {
+      "class": "border-green-200",
+      "token": 20212
+    },
+    {
+      "class": "border-green-300",
+      "token": 20213
+    },
+    {
+      "class": "border-green-400",
+      "token": 20214
+    },
+    {
+      "class": "border-green-500",
+      "token": 20215
+    },
+    {
+      "class": "border-green-600",
+      "token": 20216
+    },
+    {
+      "class": "border-green-700",
+      "token": 20217
+    },
+    {
+      "class": "border-green-800",
+      "token": 20218
+    },
+    {
+      "class": "border-green-900",
+      "token": 20219
+    },
+    {
+      "class": "border-blue-100",
+      "token": 20220
+    },
+    {
+      "class": "border-blue-200",
+      "token": 20221
+    },
+    {
+      "class": "border-blue-300",
+      "token": 20222
+    },
+    {
+      "class": "border-blue-400",
+      "token": 20223
+    },
+    {
+      "class": "border-blue-500",
+      "token": 20224
+    },
+    {
+      "class": "border-blue-600",
+      "token": 20225
+    },
+    {
+      "class": "border-blue-700",
+      "token": 20226
+    },
+    {
+      "class": "border-blue-800",
+      "token": 20227
+    },
+    {
+      "class": "border-blue-900",
+      "token": 20228
+    },
+    {
+      "class": "border-yellow-100",
+      "token": 20229
+    },
+    {
+      "class": "border-yellow-200",
+      "token": 20230
+    },
+    {
+      "class": "border-yellow-300",
+      "token": 20231
+    },
+    {
+      "class": "border-yellow-400",
+      "token": 20232
+    },
+    {
+      "class": "border-yellow-500",
+      "token": 20233
+    },
+    {
+      "class": "border-yellow-600",
+      "token": 20234
+    },
+    {
+      "class": "border-yellow-700",
+      "token": 20235
+    },
+    {
+      "class": "border-yellow-800",
+      "token": 20236
+    },
+    {
+      "class": "border-yellow-900",
+      "token": 20237
+    },
+    {
+      "class": "border-purple-100",
+      "token": 20238
+    },
+    {
+      "class": "border-purple-200",
+      "token": 20239
+    },
+    {
+      "class": "border-purple-300",
+      "token": 20240
+    },
+    {
+      "class": "border-purple-400",
+      "token": 20241
+    },
+    {
+      "class": "border-purple-500",
+      "token": 20242
+    },
+    {
+      "class": "border-purple-600",
+      "token": 20243
+    },
+    {
+      "class": "border-purple-700",
+      "token": 20244
+    },
+    {
+      "class": "border-purple-800",
+      "token": 20245
+    },
+    {
+      "class": "border-purple-900",
+      "token": 20246
+    },
+    {
+      "class": "border-orange-100",
+      "token": 20247
+    },
+    {
+      "class": "border-orange-200",
+      "token": 20248
+    },
+    {
+      "class": "border-orange-300",
+      "token": 20249
+    },
+    {
+      "class": "border-orange-400",
+      "token": 20250
+    },
+    {
+      "class": "border-orange-500",
+      "token": 20251
+    },
+    {
+      "class": "border-orange-600",
+      "token": 20252
+    },
+    {
+      "class": "border-orange-700",
+      "token": 20253
+    },
+    {
+      "class": "border-orange-800",
+      "token": 20254
+    },
+    {
+      "class": "border-orange-900",
+      "token": 20255
+    },
+    {
+      "class": "border-pink-100",
+      "token": 20256
+    },
+    {
+      "class": "border-pink-200",
+      "token": 20257
+    },
+    {
+      "class": "border-pink-300",
+      "token": 20258
+    },
+    {
+      "class": "border-pink-400",
+      "token": 20259
+    },
+    {
+      "class": "border-pink-500",
+      "token": 20260
+    },
+    {
+      "class": "border-pink-600",
+      "token": 20261
+    },
+    {
+      "class": "border-pink-700",
+      "token": 20262
+    },
+    {
+      "class": "border-pink-800",
+      "token": 20263
+    },
+    {
+      "class": "border-pink-900",
+      "token": 20264
+    },
+    {
+      "class": "border-brown-100",
+      "token": 20265
+    },
+    {
+      "class": "border-brown-200",
+      "token": 20266
+    },
+    {
+      "class": "border-brown-300",
+      "token": 20267
+    },
+    {
+      "class": "border-brown-400",
+      "token": 20268
+    },
+    {
+      "class": "border-brown-500",
+      "token": 20269
+    },
+    {
+      "class": "border-brown-600",
+      "token": 20270
+    },
+    {
+      "class": "border-brown-700",
+      "token": 20271
+    },
+    {
+      "class": "border-brown-800",
+      "token": 20272
+    },
+    {
+      "class": "border-brown-900",
+      "token": 20273
+    },
+    {
+      "class": "border-gray-100",
+      "token": 20274
+    },
+    {
+      "class": "border-gray-200",
+      "token": 20275
+    },
+    {
+      "class": "border-gray-300",
+      "token": 20276
+    },
+    {
+      "class": "border-gray-400",
+      "token": 20277
+    },
+    {
+      "class": "border-gray-500",
+      "token": 20278
+    },
+    {
+      "class": "border-gray-600",
+      "token": 20279
+    },
+    {
+      "class": "border-gray-700",
+      "token": 20280
+    },
+    {
+      "class": "border-gray-800",
+      "token": 20281
+    },
+    {
+      "class": "border-gray-900",
+      "token": 20282
+    },
+    {
+      "class": "border-neutral-100",
+      "token": 20283
+    },
+    {
+      "class": "border-neutral-200",
+      "token": 20284
+    },
+    {
+      "class": "border-neutral-300",
+      "token": 20285
+    },
+    {
+      "class": "border-neutral-400",
+      "token": 20286
+    },
+    {
+      "class": "border-neutral-500",
+      "token": 20287
+    },
+    {
+      "class": "border-neutral-600",
+      "token": 20288
+    },
+    {
+      "class": "border-neutral-700",
+      "token": 20289
+    },
+    {
+      "class": "border-neutral-800",
+      "token": 20290
+    },
+    {
+      "class": "border-neutral-900",
+      "token": 20291
+    }
+  ]
+}
