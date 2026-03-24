@@ -1,5 +1,6 @@
 import json
 from itertools import count
+from pathlib import Path
 
 
 def make():
@@ -31,13 +32,15 @@ def make():
         "wbr",
     ]
 
+    # Tailwind CSS v4.2 default palette families (with shade steps 50-950)
     palette_colors = [
         "slate", "gray", "zinc", "neutral", "stone",
         "red", "orange", "amber", "yellow", "lime",
         "green", "emerald", "teal", "cyan", "sky",
         "blue", "indigo", "violet", "purple", "fuchsia",
-        "pink", "rose",
+        "pink", "rose", "taupe", "mauve", "mist", "olive",
     ]
+    plain_colors = ["inherit", "current", "transparent", "black", "white"]
     color_steps = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]
 
     display_classes = ["block", "inline-block", "inline", "hidden", "contents"]
@@ -62,12 +65,19 @@ def make():
     ]
     spacing_classes = (
         [f"m-{s}" for s in spacing_scale]
+        + ["m-auto"]
         + [f"mx-{s}" for s in spacing_scale]
+        + ["mx-auto"]
         + [f"my-{s}" for s in spacing_scale]
+        + ["my-auto"]
         + [f"mt-{s}" for s in spacing_scale]
+        + ["mt-auto"]
         + [f"mr-{s}" for s in spacing_scale]
+        + ["mr-auto"]
         + [f"mb-{s}" for s in spacing_scale]
+        + ["mb-auto"]
         + [f"ml-{s}" for s in spacing_scale]
+        + ["ml-auto"]
         + [f"p-{s}" for s in spacing_scale]
         + [f"px-{s}" for s in spacing_scale]
         + [f"py-{s}" for s in spacing_scale]
@@ -88,6 +98,13 @@ def make():
         "min-w-0", "min-w-full", "min-h-0", "min-h-full", "min-h-screen",
         "max-w-none", "max-w-xs", "max-w-sm", "max-w-md", "max-w-lg", "max-w-xl", "max-w-2xl", "max-w-3xl", "max-w-4xl", "max-w-5xl", "max-w-6xl", "max-w-7xl", "max-w-full", "max-w-prose",
     ] + [f"w-{s}" for s in spacing_scale] + [f"h-{s}" for s in spacing_scale]
+    break_classes = [
+        "break-before-auto", "break-before-avoid", "break-before-all", "break-before-avoid-page", "break-before-page",
+        "break-before-left", "break-before-right", "break-before-column",
+        "break-inside-auto", "break-inside-avoid", "break-inside-avoid-page", "break-inside-avoid-column",
+        "break-after-auto", "break-after-avoid", "break-after-all", "break-after-avoid-page", "break-after-page",
+        "break-after-left", "break-after-right", "break-after-column",
+    ]
 
     typography_classes = [
         "font-sans", "font-serif", "font-mono",
@@ -104,6 +121,13 @@ def make():
 
     border_radius_shadow_classes = [
         "border", "border-0", "border-2", "border-4", "border-8",
+        "border-x", "border-y", "border-t", "border-r", "border-b", "border-l",
+        "border-x-0", "border-x-2", "border-x-4", "border-x-8",
+        "border-y-0", "border-y-2", "border-y-4", "border-y-8",
+        "border-t-0", "border-t-2", "border-t-4", "border-t-8",
+        "border-r-0", "border-r-2", "border-r-4", "border-r-8",
+        "border-b-0", "border-b-2", "border-b-4", "border-b-8",
+        "border-l-0", "border-l-2", "border-l-4", "border-l-8",
         "rounded-none", "rounded-sm", "rounded", "rounded-md", "rounded-lg", "rounded-xl", "rounded-2xl", "rounded-3xl", "rounded-full",
         "shadow-sm", "shadow", "shadow-md", "shadow-lg", "shadow-xl", "shadow-2xl", "shadow-inner", "shadow-none",
         "outline-none", "ring-0", "ring-1", "ring-2", "ring-4", "ring-8",
@@ -142,6 +166,14 @@ def make():
     from_color_classes = [f"from-{color}-{step}" for color in palette_colors for step in color_steps]
     via_color_classes = [f"via-{color}-{step}" for color in palette_colors for step in color_steps]
     to_color_classes = [f"to-{color}-{step}" for color in palette_colors for step in color_steps]
+    bg_plain_color_classes = [f"bg-{color}" for color in plain_colors]
+    text_plain_color_classes = [f"text-{color}" for color in plain_colors]
+    border_plain_color_classes = [f"border-{color}" for color in plain_colors]
+    ring_plain_color_classes = [f"ring-{color}" for color in plain_colors]
+    divide_plain_color_classes = [f"divide-{color}" for color in plain_colors]
+    from_plain_color_classes = [f"from-{color}" for color in plain_colors]
+    via_plain_color_classes = [f"via-{color}" for color in plain_colors]
+    to_plain_color_classes = [f"to-{color}" for color in plain_colors]
 
     gradients = [
         "bg-gradient-to-t", "bg-gradient-to-tr", "bg-gradient-to-r", "bg-gradient-to-br",
@@ -149,20 +181,8 @@ def make():
     ]
 
     state_prefixes = ["hover", "focus", "active", "disabled", "visited", "checked", "first", "last", "odd", "even", "required", "invalid"]
-    state_base = [
-        "underline", "opacity-75", "opacity-100", "scale-95", "scale-100", "shadow", "shadow-lg",
-        "ring-2", "ring-4", "border", "border-2",
-    ]
-    state_classes = [f"{state}:{cls}" for state in state_prefixes for cls in state_base]
-
     responsive_prefixes = ["sm", "md", "lg", "xl", "2xl"]
-    responsive_base = [
-        "block", "hidden", "flex", "grid", "flex-row", "flex-col",
-        "p-2", "p-4", "p-6", "m-2", "m-4", "m-6",
-        "text-sm", "text-base", "text-lg", "text-xl",
-        "w-full", "max-w-md", "max-w-xl", "max-w-3xl",
-    ]
-    responsive_classes = [f"{prefix}:{cls}" for prefix in responsive_prefixes for cls in responsive_base]
+    variant_prefixes = state_prefixes + responsive_prefixes
 
     all_classes = (
         display_classes
@@ -170,21 +190,29 @@ def make():
         + positioning_classes
         + spacing_classes
         + width_height_classes
+        + break_classes
         + typography_classes
         + border_radius_shadow_classes
         + background_effects_classes
         + interaction_transition_classes
         + gradients
         + bg_classes
+        + bg_plain_color_classes
         + text_color_classes
+        + text_plain_color_classes
         + border_color_classes
+        + border_plain_color_classes
         + ring_color_classes
+        + ring_plain_color_classes
         + divide_color_classes
+        + divide_plain_color_classes
         + from_color_classes
+        + from_plain_color_classes
         + via_color_classes
+        + via_plain_color_classes
         + to_color_classes
-        + state_classes
-        + responsive_classes
+        + to_plain_color_classes
+        + variant_prefixes
     )
     all_classes = list(dict.fromkeys(all_classes))
 
@@ -193,7 +221,8 @@ def make():
         "classes": [{"class": cls, "token": next(token_counter)} for cls in all_classes],
     }
 
-    output_path = "pulse_lookup.json"
+    output_path = Path(__file__).parent.parent / "data" / "pulse_lookup.json"
+    output_path.parent.mkdir(exist_ok=True)
     with open(output_path, "w") as f:
         json.dump(lookup, f, indent=2)
 

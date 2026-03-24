@@ -19,8 +19,10 @@ def generate_ui_matrix(count=5000):
         "Retro/Brutalist", "Soft Neumorphism", "Enterprise Professional", "Cyberpunk"
     ]
     colors = [
-        "Slate & Indigo", "Zinc & Emerald", "Rose & Amber", "Neutral gray & Blue", 
-        "Monochrome Black/White", "Deep Purple & Gold", "Cyan & Slate", "Orange & Zinc"
+        "Red", "Orange", "Amber", "Yellow", "Lime", "Green", "Emerald", "Teal",
+        "Cyan", "Sky", "Blue", "Indigo", "Violet", "Purple", "Fuchsia", "Pink",
+        "Rose", "Slate", "Gray", "Zinc", "Neutral", "Stone", "Taupe", "Mauve",
+        "Mist", "Olive", "Black", "White"
     ]
     densities = ["Compact (tight padding)", "Standard", "Spacious (airy)", "Information-dense"]
     radii = ["Sharp (rounded-none)", "Medium (rounded-md)", "Soft (rounded-2xl)", "Full (rounded-full)"]
@@ -46,8 +48,10 @@ def generate_ui_matrix(count=5000):
     return list(prompts)
 
 if __name__ == "__main__":
+    from pathlib import Path
     unique_prompts = generate_ui_matrix(5000)
-    with open("pulse_prompts.json", "w") as f:
+    out = Path(__file__).parent.parent / "data" / "pulse_prompts.json"
+    with open(out, "w") as f:
         json.dump(unique_prompts, f, indent=2)
 
     print(f"Generated {len(unique_prompts)} unique instructions.")

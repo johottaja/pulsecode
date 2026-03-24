@@ -3,7 +3,7 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 
-_lookup_path = Path(__file__).parent / "pulse_lookup.json"
+_lookup_path = Path(__file__).parent.parent / "data" / "pulse_lookup.json"
 with open(_lookup_path) as f:
     _lookup = json.load(f)
 
@@ -49,10 +49,23 @@ class _PulseParser(HTMLParser):
             self._stack[-1].children.append(text)
 
 
+def _encode_class(cls: str) -> str:
+    opacity_suffix = ""
+    if "/" in cls:
+        cls, opacity_suffix = cls.rsplit("/", 1)
+        opacity_suffix = f"/{opacity_suffix}"
+
+    segments = cls.split(":")
+    tokens = [_class_map.get(seg, f"~{seg}~") for seg in segments]
+    return "_".join(tokens) + opacity_suffix
+
+
 def _encode_node(node: _Node) -> str:
     tag_hex = _tag_map.get(node.tag, f"~{node.tag}~")
 
-    class_parts = [_class_map.get(cls, f"~{cls}~") for cls in node.classes]
+    class_parts = []
+    for cls in node.classes:
+        class_parts.append(_encode_class(cls))
 
     prefix = tag_hex
     if class_parts:
@@ -81,14 +94,20 @@ def to_string_form(pulse: str) -> str:
 
 
 def encode(code: str) -> str:
-    parser = _PulseParser()
-    parser.feed(code)
+    
+    code = code.replace("\\\"", "\"").replace("\\'", "'").replace("\\n", "")
+    wrapped_code = f"<div class='pulse-root'>{code}</div>"
 
+    parser = _PulseParser()
+    parser.feed(wrapped_code)
+
+    root_node = parser._root.children[0] if parser._root.children else None
     parts = []
-    for child in parser._root.children:
-        if isinstance(child, _Node):
-            parts.append(_encode_node(child))
-        elif isinstance(child, str):
-            parts.append(child)
+    if isinstance(root_node, _Node):
+        for child in root_node.children:
+            if isinstance(child, _Node):
+                parts.append(_encode_node(child))
+            elif isinstance(child, str):
+                parts.append(f"|{child}")
 
     return ";".join(parts)

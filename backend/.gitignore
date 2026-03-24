@@ -9,9 +9,10 @@ wheels/
 # Virtual environments
 .venv
 
-pulse_lookup.json
-pulse_prompts.json
-training_data.jsonl
+# Django
+*.sqlite3
+
+data/
 
 .env
 .env.local
