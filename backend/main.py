@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from coder import encode, to_string_form
+from encoder import encode, to_string_form
 
 _enc = tiktoken.get_encoding("cl100k_base")
 
